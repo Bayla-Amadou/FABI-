@@ -13,16 +13,13 @@
     scroll-behavior: smooth;
   }
   body {
-    @apply bg-cream text-ink-800 font-sans antialiased;
-    background-image:
-      radial-gradient(1200px 800px at 50% -10%, #FBF6EC 0%, #F5ECDF 60%, #EFE2CC 100%);
-    background-attachment: fixed;
+    @apply bg-paper text-ink-800 font-sans antialiased;
   }
   h1, h2, h3, h4 {
     @apply font-display tracking-tight;
   }
   ::selection {
-    @apply bg-bronze/25 text-ink-900;
+    @apply bg-bronze/20 text-ink-900;
   }
 }
 
@@ -31,24 +28,27 @@
     @apply mx-auto w-full max-w-7xl px-6 md:px-10;
   }
 
-  /* ------- Buttons ------- */
+  /* Buttons — épurés, uppercase spaced */
   .btn {
     @apply inline-flex items-center justify-center gap-2 rounded-full px-8 py-3.5 text-[11px] font-medium uppercase tracking-[0.28em] transition-all duration-300;
   }
   .btn-bronze {
-    @apply btn bg-bronze text-cream-50 hover:bg-bronze-dark shadow-soft;
+    @apply btn bg-bronze text-white hover:bg-bronze-dark;
   }
   .btn-outline {
-    @apply btn border border-bronze/60 text-bronze-dark hover:bg-bronze hover:text-cream-50;
+    @apply btn border border-ink-900 text-ink-900 hover:bg-ink-900 hover:text-white;
+  }
+  .btn-outline-bronze {
+    @apply btn border border-bronze text-bronze hover:bg-bronze hover:text-white;
   }
   .btn-ink {
-    @apply btn bg-ink-800 text-cream-50 hover:bg-ink-700;
+    @apply btn bg-ink-900 text-white hover:bg-ink-800;
   }
   .btn-outline-light {
-    @apply btn border border-cream/60 text-cream hover:bg-cream hover:text-ink-800;
+    @apply btn border border-white/60 text-white hover:bg-white hover:text-ink-900;
   }
 
-  /* ------- Typography ------- */
+  /* Typography */
   .eyebrow {
     @apply inline-flex items-center gap-3 text-[11px] font-medium uppercase tracking-[0.35em] text-bronze;
   }
@@ -68,48 +68,48 @@
     @apply font-display font-black text-2xl sm:text-3xl md:text-4xl leading-tight uppercase text-ink-900;
   }
   .subtitle {
-    @apply font-serif text-2xl md:text-3xl italic text-ink-700 leading-snug;
+    @apply font-serif text-xl md:text-2xl italic text-ink-500 leading-snug;
   }
   .lead {
-    @apply text-base md:text-lg text-ink-600 leading-relaxed;
+    @apply text-base md:text-lg text-ink-500 leading-relaxed;
   }
 
-  /* ------- Cards ------- */
-  .card-bronze {
-    @apply relative rounded-[28px] border border-bronze/30 bg-cream-50/70 backdrop-blur-sm p-8 md:p-10;
+  /* Cards — minimal, thin bronze rule */
+  .card-clean {
+    @apply relative rounded-2xl bg-white border border-ink-100 p-8 md:p-10 transition-all duration-500;
   }
-  .card-bronze::before {
-    content: "";
-    position: absolute;
-    inset: 6px;
-    border-radius: 22px;
-    border: 1px solid rgba(156, 122, 60, 0.15);
-    pointer-events: none;
+  .card-clean:hover {
+    @apply border-bronze/40 shadow-card;
+  }
+  .card-bronze {
+    @apply relative rounded-2xl bg-white border border-bronze/25 p-8 md:p-10;
   }
   .icon-circle {
-    @apply mx-auto grid h-16 w-16 place-items-center rounded-full bg-cream-200/80 text-bronze;
+    @apply mx-auto grid h-14 w-14 place-items-center rounded-full border border-bronze/30 text-bronze;
   }
   .icon-circle-lg {
-    @apply mx-auto grid h-20 w-20 place-items-center rounded-full bg-cream-200/80 text-bronze;
+    @apply mx-auto grid h-20 w-20 place-items-center rounded-full border border-bronze/30 text-bronze;
   }
 
-  /* ------- Field / form ------- */
+  /* Form fields */
   .field {
-    @apply w-full rounded-xl border border-ink-800/15 bg-cream-50 px-4 py-3 text-sm text-ink-800 placeholder:text-ink-400 focus:border-bronze focus:ring-2 focus:ring-bronze/25 focus:outline-none transition-all;
+    @apply w-full rounded-xl border border-ink-200 bg-white px-4 py-3 text-sm text-ink-800 placeholder:text-ink-400 focus:border-bronze focus:ring-2 focus:ring-bronze/20 focus:outline-none transition-all;
   }
 
-  /* ------- Small parts ------- */
+  /* Small parts */
   .rule {
     @apply mx-auto block h-px w-16 bg-bronze;
-  }
-  .rule-lg {
-    @apply mx-auto block h-px w-24 bg-bronze;
   }
   .dot {
     @apply inline-block h-1 w-1 rounded-full bg-bronze mx-3 align-middle;
   }
   .bullet-row {
-    @apply inline-flex items-center gap-0 text-[11px] font-medium uppercase tracking-[0.3em] text-bronze;
+    @apply inline-flex items-center text-[11px] font-medium uppercase tracking-[0.3em] text-bronze;
+  }
+
+  /* Section separator */
+  .section-sep {
+    @apply mx-auto my-16 block h-px w-24 bg-bronze;
   }
 }
 

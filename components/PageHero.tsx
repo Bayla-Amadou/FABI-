@@ -11,13 +11,7 @@ export default function PageHero({
   image?: string;
 }) {
   return (
-    <section className="relative pt-40 pb-16 md:pt-48 md:pb-24 overflow-hidden">
-      <div aria-hidden className="pointer-events-none absolute -top-24 -right-24 h-[500px] w-[500px] opacity-[0.08]">
-        <Feather />
-      </div>
-      <div aria-hidden className="pointer-events-none absolute -bottom-24 -left-24 h-[500px] w-[500px] opacity-[0.06] rotate-180">
-        <Feather />
-      </div>
+    <section className="relative pt-40 pb-16 md:pt-48 md:pb-20 overflow-hidden bg-white">
       <div className="container-x relative text-center max-w-4xl mx-auto">
         <Reveal>
           <div className="flex items-center gap-3 justify-center">
@@ -36,22 +30,5 @@ export default function PageHero({
         )}
       </div>
     </section>
-  );
-}
-
-function Feather() {
-  return (
-    <svg viewBox="0 0 400 400" className="h-full w-full">
-      <defs>
-        <linearGradient id="ph-feat" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#C9A66B" />
-          <stop offset="100%" stopColor="#9C7A3C" />
-        </linearGradient>
-      </defs>
-      <path fill="url(#ph-feat)" d="M200 20 C 260 100, 300 170, 300 240 C 300 320, 250 372, 200 384 C 150 372, 100 320, 100 240 C 100 170, 140 100, 200 20 Z" />
-      <g stroke="#F5ECDF" strokeWidth="1" fill="none" opacity="0.7">
-        <path d="M200 40 L 200 380" />
-      </g>
-    </svg>
   );
 }

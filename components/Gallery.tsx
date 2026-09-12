@@ -36,7 +36,7 @@ export default function Gallery({ images, name }: { images: string[]; name: stri
               className="h-full w-full object-cover transition-transform duration-1000 group-hover:scale-110"
             />
             {i === 3 && images.length > 5 && (
-              <span className="absolute inset-0 grid place-items-center bg-ink-900/50 text-cream text-xs font-medium tracking-[0.3em] uppercase">
+              <span className="absolute inset-0 grid place-items-center bg-ink-900/50 text-white text-xs font-medium tracking-[0.3em] uppercase">
                 + {images.length - 5} photos
               </span>
             )}
@@ -49,14 +49,14 @@ export default function Gallery({ images, name }: { images: string[]; name: stri
           <button
             aria-label="Fermer"
             onClick={() => setOpen(false)}
-            className="absolute top-5 right-5 inline-flex h-12 w-12 items-center justify-center rounded-full border border-cream/30 text-cream hover:bg-cream hover:text-ink-900"
+            className="absolute top-5 right-5 inline-flex h-12 w-12 items-center justify-center rounded-full border border-white/30 text-white hover:bg-white hover:text-ink-900"
           >
             <X className="h-5 w-5" />
           </button>
           <button
             aria-label="Précédent"
             onClick={prev}
-            className="absolute left-4 md:left-10 inline-flex h-12 w-12 items-center justify-center rounded-full border border-cream/30 text-cream hover:bg-cream hover:text-ink-900"
+            className="absolute left-4 md:left-10 inline-flex h-12 w-12 items-center justify-center rounded-full border border-white/30 text-white hover:bg-white hover:text-ink-900"
           >
             <ChevronLeft className="h-5 w-5" />
           </button>
@@ -64,11 +64,11 @@ export default function Gallery({ images, name }: { images: string[]; name: stri
           <button
             aria-label="Suivant"
             onClick={next}
-            className="absolute right-4 md:right-10 inline-flex h-12 w-12 items-center justify-center rounded-full border border-cream/30 text-cream hover:bg-cream hover:text-ink-900"
+            className="absolute right-4 md:right-10 inline-flex h-12 w-12 items-center justify-center rounded-full border border-white/30 text-white hover:bg-white hover:text-ink-900"
           >
             <ChevronRight className="h-5 w-5" />
           </button>
-          <p className="absolute bottom-6 left-1/2 -translate-x-1/2 text-[11px] uppercase tracking-[0.3em] text-cream/70">
+          <p className="absolute bottom-6 left-1/2 -translate-x-1/2 text-[11px] uppercase tracking-[0.3em] text-white/70">
             {current + 1} / {images.length}
           </p>
         </div>

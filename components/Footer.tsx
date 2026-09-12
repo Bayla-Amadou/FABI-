@@ -5,12 +5,12 @@ import { nav, site } from "@/lib/site";
 
 export default function Footer() {
   return (
-    <footer className="relative overflow-hidden bg-ink-900 text-cream-100">
+    <footer className="relative overflow-hidden bg-ink-900 text-white/90">
       <div className="container-x relative py-20 md:py-24">
         <div className="grid gap-14 lg:grid-cols-4">
           <div className="lg:col-span-2 max-w-md">
             <Logo variant="light" />
-            <p className="mt-8 text-sm text-cream-100/75 leading-relaxed font-serif italic text-lg">
+            <p className="mt-8 text-sm text-white/75 leading-relaxed font-serif italic text-lg">
               L'art de vous accompagner. À Dakar et partout au Sénégal, une
               conciergerie pensée pour les voyageurs exigeants et les
               propriétaires ambitieux.
@@ -28,7 +28,7 @@ export default function Footer() {
                   key={label}
                   href={href}
                   aria-label={label}
-                  className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-cream/20 hover:bg-bronze hover:border-bronze hover:text-cream-50 transition-all"
+                  className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/20 hover:bg-bronze hover:border-bronze hover:text-white transition-all"
                 >
                   <Icon className="h-4 w-4" />
                 </a>
@@ -44,7 +44,7 @@ export default function Footer() {
                 <li key={n.href}>
                   <Link
                     href={n.href}
-                    className="text-sm text-cream-100/80 hover:text-cream-50 transition-colors"
+                    className="text-sm text-white/80 hover:text-white transition-colors"
                   >
                     {n.label}
                   </Link>
@@ -56,27 +56,27 @@ export default function Footer() {
             <h4 className="text-[11px] uppercase tracking-[0.3em] text-bronze-light">
               Contact
             </h4>
-            <ul className="mt-6 space-y-4 text-sm text-cream-100/80">
+            <ul className="mt-6 space-y-4 text-sm text-white/80">
               <li className="flex items-start gap-3">
                 <MapPin className="h-4 w-4 mt-0.5 text-bronze-light" />
                 {site.address}
               </li>
               <li className="flex items-start gap-3">
                 <Phone className="h-4 w-4 mt-0.5 text-bronze-light" />
-                <a href={site.phoneHref} className="hover:text-cream-50">
+                <a href={site.phoneHref} className="hover:text-white">
                   {site.phone}
                 </a>
               </li>
               <li className="flex items-start gap-3">
                 <Mail className="h-4 w-4 mt-0.5 text-bronze-light" />
-                <a href={site.emailHref} className="hover:text-cream-50">
+                <a href={site.emailHref} className="hover:text-white">
                   {site.email}
                 </a>
               </li>
             </ul>
           </div>
         </div>
-        <div className="mt-16 pt-8 border-t border-cream/10 flex flex-col md:flex-row items-center justify-between gap-4 text-[11px] uppercase tracking-[0.25em] text-cream-100/45">
+        <div className="mt-16 pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4 text-[11px] uppercase tracking-[0.25em] text-white/50">
           <p>© {new Date().getFullYear()} FABI Conciergerie · Dakar</p>
           <p className="font-serif italic normal-case tracking-normal text-bronze-light text-base">
             L'art de vous accompagner.

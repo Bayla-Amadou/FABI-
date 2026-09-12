@@ -28,7 +28,7 @@ export default function ContactPage() {
               { icon: Mail, title: "Email", value: site.email, href: site.emailHref },
             ].map((item, i) => (
               <Reveal key={item.title} delay={i * 0.1}>
-                <div className="rounded-2xl border border-bronze/25 bg-cream-50 p-7">
+                <div className="rounded-2xl border border-bronze/25 bg-white p-7">
                   <item.icon className="h-5 w-5 text-bronze" strokeWidth={1.5} />
                   <h3 className="mt-4 font-display font-bold text-lg uppercase text-ink-900">{item.title}</h3>
                   {item.href ? (
@@ -42,10 +42,10 @@ export default function ContactPage() {
               </Reveal>
             ))}
             <Reveal delay={0.3}>
-              <div className="rounded-2xl bg-ink-900 text-cream p-7">
+              <div className="rounded-2xl bg-ink-900 text-white p-7">
                 <Clock className="h-5 w-5 text-bronze-light" strokeWidth={1.5} />
                 <h3 className="mt-4 font-display font-bold text-lg uppercase">Disponibilité</h3>
-                <p className="mt-2 text-sm text-cream/75">Conciergerie 7 jours sur 7 — 8h à 22h.</p>
+                <p className="mt-2 text-sm text-white/75">Conciergerie 7 jours sur 7 — 8h à 22h.</p>
                 <a href={site.whatsappHref} target="_blank" rel="noopener noreferrer" className="btn-bronze mt-6 w-full">
                   <MessageCircle className="h-4 w-4" /> WhatsApp
                 </a>

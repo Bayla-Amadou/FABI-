@@ -121,7 +121,7 @@ export default function HomePage() {
               {travellerServices.map((s, i) => (
                 <Reveal key={s.title} delay={i * 0.08}>
                   <div className="flex gap-5">
-                    <div className="shrink-0 grid h-12 w-12 place-items-center rounded-full bg-cream-200/70 text-bronze">
+                    <div className="shrink-0 grid h-12 w-12 place-items-center rounded-full bg-paper-200 text-bronze">
                       <s.icon className="h-5 w-5" strokeWidth={1.5} />
                     </div>
                     <div>
@@ -149,7 +149,7 @@ export default function HomePage() {
       </section>
 
       {/* ---- SECTION : POUR LES PROPRIÉTAIRES ---- */}
-      <section className="relative py-24 md:py-32 bg-cream-100/70 border-y border-bronze/15">
+      <section className="relative py-24 md:py-32 bg-paper-100 border-y border-bronze/15">
         <div className="container-x">
           <SectionHeader
             eyebrow="Pour les propriétaires"
@@ -164,7 +164,7 @@ export default function HomePage() {
               {ownerServices.map((s, i) => (
                 <Reveal key={s.title} delay={i * 0.08}>
                   <div className="flex gap-5">
-                    <div className="shrink-0 grid h-12 w-12 place-items-center rounded-full bg-cream-200/70 text-bronze">
+                    <div className="shrink-0 grid h-12 w-12 place-items-center rounded-full bg-paper-200 text-bronze">
                       <s.icon className="h-5 w-5" strokeWidth={1.5} />
                     </div>
                     <div>

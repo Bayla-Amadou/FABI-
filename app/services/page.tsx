@@ -49,7 +49,7 @@ export default function ServicesPage() {
                 {services.map((s, i) => (
                   <Reveal key={s.title} delay={i * 0.04}>
                     <div className="flex gap-5">
-                      <div className="shrink-0 grid h-12 w-12 place-items-center rounded-full bg-cream-200/70 text-bronze">
+                      <div className="shrink-0 grid h-12 w-12 place-items-center rounded-full bg-paper-200 text-bronze">
                         <s.icon className="h-5 w-5" strokeWidth={1.5} />
                       </div>
                       <div>

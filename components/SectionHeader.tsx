@@ -28,13 +28,13 @@ export default function SectionHeader({
         </Reveal>
       )}
       <Reveal delay={0.1}>
-        <h2 className={`mt-6 font-display font-black uppercase leading-[1.05] tracking-tight text-balance text-4xl sm:text-5xl md:text-6xl ${isLight ? "text-cream" : "text-ink-900"}`}>
+        <h2 className={`mt-6 font-display font-black uppercase leading-[1.05] tracking-tight text-balance text-4xl sm:text-5xl md:text-6xl ${isLight ? "text-white" : "text-ink-900"}`}>
           {title}
         </h2>
       </Reveal>
       {description && (
         <Reveal delay={0.2}>
-          <p className={`mt-6 font-serif italic text-xl md:text-2xl leading-snug ${isLight ? "text-cream/80" : "text-ink-600"}`}>
+          <p className={`mt-6 font-serif italic text-xl md:text-2xl leading-snug ${isLight ? "text-white/80" : "text-ink-600"}`}>
             {description}
           </p>
         </Reveal>

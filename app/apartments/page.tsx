@@ -26,7 +26,7 @@ export default function ApartmentsPage() {
                 key={f}
                 className={`rounded-full border px-5 py-2.5 text-[11px] uppercase tracking-[0.28em] transition-all ${
                   i === 0
-                    ? "border-bronze bg-bronze text-cream-50"
+                    ? "border-bronze bg-bronze text-white"
                     : "border-bronze/40 text-ink-700 hover:border-bronze hover:text-bronze"
                 }`}
               >

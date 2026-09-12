@@ -23,21 +23,12 @@ export default function HeroSlider() {
     setIndex((i) => (i + dir + slides.length) % slides.length);
 
   return (
-    <section className="relative min-h-[100svh] w-full overflow-hidden bg-cream pt-24 md:pt-28">
-      {/* Corner ornaments */}
-      <div aria-hidden className="pointer-events-none absolute -top-24 -right-24 h-[560px] w-[560px] opacity-[0.08]">
-        <FeatherSVG />
-      </div>
-      <div aria-hidden className="pointer-events-none absolute -bottom-24 -left-24 h-[560px] w-[560px] opacity-[0.08] rotate-180">
-        <FeatherSVG />
-      </div>
-
-      <div className="container-x relative grid gap-12 lg:grid-cols-12 items-center pb-16">
+    <section className="relative min-h-[100svh] w-full overflow-hidden bg-white pt-28 md:pt-32">
+      <div className="container-x relative grid gap-14 lg:grid-cols-12 items-center pb-16">
         <div className="lg:col-span-6 relative z-10 text-center lg:text-left">
           <div className="flex items-center gap-3 justify-center lg:justify-start">
             <span className="eyebrow-line" />
             <span className="eyebrow">Dakar <span className="dot" /> Sénégal</span>
-            <span className="eyebrow-line" />
           </div>
           <h1 className="heading-hero mt-8">
             L'art de vous accompagner.
@@ -55,17 +46,16 @@ export default function HeroSlider() {
               Confier mon bien
             </Link>
           </div>
-          <div className="mt-14 flex items-center gap-2 justify-center lg:justify-start text-bronze">
-            <span className="rule" />
+          <div className="mt-14 flex items-center gap-3 justify-center lg:justify-start">
+            <span className="h-px w-8 bg-bronze" />
             <span className="bullet-row">
               <span>PROXIMITÉ</span><span className="dot" /><span>FIABILITÉ</span><span className="dot" /><span>EXCELLENCE</span>
             </span>
-            <span className="rule" />
           </div>
         </div>
 
         <div className="lg:col-span-6 relative">
-          <div className="relative aspect-[4/5] w-full max-w-[560px] mx-auto rounded-[36px] overflow-hidden shadow-premium border border-bronze/20">
+          <div className="relative aspect-[4/5] w-full max-w-[560px] mx-auto rounded-2xl overflow-hidden shadow-premium">
             <AnimatePresence mode="sync">
               <motion.img
                 key={index}
@@ -79,69 +69,31 @@ export default function HeroSlider() {
               />
             </AnimatePresence>
             <div className="absolute inset-0 bg-gradient-to-t from-ink-900/50 via-transparent to-transparent" />
-            <div className="absolute bottom-6 left-6 right-6 flex items-end justify-between text-cream">
+            <div className="absolute bottom-6 left-6 right-6 flex items-end justify-between text-white">
               <div>
-                <p className="text-[10px] uppercase tracking-[0.35em] text-cream/80">Sélection</p>
+                <p className="text-[10px] uppercase tracking-[0.35em] text-white/80">Sélection</p>
                 <p className="font-serif italic text-xl mt-1">Adresses signature</p>
               </div>
               <div className="flex items-center gap-2">
                 <button
                   onClick={() => go(-1)}
                   aria-label="Précédent"
-                  className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-cream/15 backdrop-blur hover:bg-cream hover:text-ink-900 transition"
+                  className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-white/15 backdrop-blur hover:bg-white hover:text-ink-900 transition"
                 >
                   <ChevronLeft className="h-4 w-4" />
                 </button>
                 <button
                   onClick={() => go(1)}
                   aria-label="Suivant"
-                  className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-cream/15 backdrop-blur hover:bg-cream hover:text-ink-900 transition"
+                  className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-white/15 backdrop-blur hover:bg-white hover:text-ink-900 transition"
                 >
                   <ChevronRight className="h-4 w-4" />
                 </button>
               </div>
             </div>
           </div>
-          {/* Badge */}
-          <div className="hidden md:block absolute -bottom-8 -left-4 lg:-left-10 rounded-full bg-cream-50 border border-bronze/25 shadow-card px-6 py-4">
-            <p className="text-[10px] uppercase tracking-[0.35em] text-bronze">Basée à Dakar</p>
-            <p className="font-serif italic text-lg text-ink-800">Depuis toujours à vos côtés.</p>
-          </div>
         </div>
       </div>
-
-      {/* scroll cue */}
-      <div className="absolute bottom-6 left-1/2 -translate-x-1/2 hidden md:flex flex-col items-center gap-2 text-bronze">
-        <span className="h-8 w-px bg-bronze/50" />
-        <span className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-bronze/50">
-          <ChevronRight className="h-4 w-4 rotate-90" />
-        </span>
-      </div>
     </section>
-  );
-}
-
-function FeatherSVG() {
-  return (
-    <svg viewBox="0 0 400 400" className="h-full w-full">
-      <defs>
-        <linearGradient id="feat" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#C9A66B" />
-          <stop offset="100%" stopColor="#9C7A3C" />
-        </linearGradient>
-      </defs>
-      <g fill="url(#feat)">
-        <path d="M200 20 C 260 100, 300 170, 300 240 C 300 320, 250 372, 200 384 C 150 372, 100 320, 100 240 C 100 170, 140 100, 200 20 Z" />
-      </g>
-      <g stroke="#F5ECDF" strokeWidth="1" fill="none" opacity="0.7">
-        <path d="M200 40 L 200 380" />
-        {Array.from({ length: 14 }).map((_, i) => (
-          <g key={i}>
-            <path d={`M200 ${60 + i * 22} L ${160 - i * 2} ${80 + i * 22}`} />
-            <path d={`M200 ${60 + i * 22} L ${240 + i * 2} ${80 + i * 22}`} />
-          </g>
-        ))}
-      </g>
-    </svg>
   );
 }

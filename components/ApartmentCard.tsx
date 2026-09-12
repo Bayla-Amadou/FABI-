@@ -12,7 +12,7 @@ export default function ApartmentCard({
   return (
     <Link
       href={`/apartments/${apartment.slug}`}
-      className="group relative flex flex-col overflow-hidden rounded-[28px] border border-bronze/25 bg-cream-50 shadow-card transition-all duration-500 hover:-translate-y-1 hover:shadow-premium"
+      className="group relative flex flex-col overflow-hidden rounded-[28px] border border-bronze/25 bg-white shadow-card transition-all duration-500 hover:-translate-y-1 hover:shadow-premium"
     >
       <div className="relative aspect-[4/5] overflow-hidden">
         <img
@@ -23,15 +23,15 @@ export default function ApartmentCard({
         />
         <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-ink-900/70 via-ink-900/10 to-transparent" />
         <div className="absolute top-4 left-4">
-          <span className="inline-flex items-center rounded-full bg-cream-50/95 backdrop-blur px-3 py-1 text-[10px] font-medium uppercase tracking-[0.28em] text-bronze-dark">
+          <span className="inline-flex items-center rounded-full bg-white/95 backdrop-blur px-3 py-1 text-[10px] font-medium uppercase tracking-[0.28em] text-bronze-dark">
             {apartment.neighborhood}
           </span>
         </div>
-        <div className="absolute top-4 right-4 inline-flex h-10 w-10 items-center justify-center rounded-full bg-cream-50/95 text-ink-800 opacity-0 -translate-y-2 transition-all duration-500 group-hover:opacity-100 group-hover:translate-y-0">
+        <div className="absolute top-4 right-4 inline-flex h-10 w-10 items-center justify-center rounded-full bg-white/95 text-ink-800 opacity-0 -translate-y-2 transition-all duration-500 group-hover:opacity-100 group-hover:translate-y-0">
           <ArrowUpRight className="h-4 w-4" />
         </div>
-        <div className="absolute bottom-5 left-5 right-5 text-cream">
-          <p className="text-[10px] uppercase tracking-[0.3em] text-cream/85">
+        <div className="absolute bottom-5 left-5 right-5 text-white">
+          <p className="text-[10px] uppercase tracking-[0.3em] text-white/85">
             {apartment.city}, Sénégal
           </p>
           <h3 className="mt-1 font-display font-black text-2xl uppercase">{apartment.name}</h3>

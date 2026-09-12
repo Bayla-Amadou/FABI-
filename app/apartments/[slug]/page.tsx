@@ -93,7 +93,7 @@ export default function ApartmentDetail({
                 { icon: Users, label: "Capacité", value: `${apt.capacity} pers.` },
                 { icon: Ruler, label: "Surface", value: `${apt.surface} m²` },
               ].map((f) => (
-                <div key={f.label} className="rounded-2xl border border-bronze/25 bg-cream-50 p-5">
+                <div key={f.label} className="rounded-2xl border border-bronze/25 bg-white p-5">
                   <f.icon className="h-5 w-5 text-bronze" strokeWidth={1.5} />
                   <p className="mt-4 text-[10px] uppercase tracking-[0.28em] text-ink-500">
                     {f.label}
@@ -123,7 +123,7 @@ export default function ApartmentDetail({
                   {apt.amenities.map((a) => (
                     <li
                       key={a}
-                      className="flex items-center gap-3 rounded-xl border border-bronze/20 bg-cream-50 px-4 py-3 text-sm text-ink-700"
+                      className="flex items-center gap-3 rounded-xl border border-bronze/20 bg-white px-4 py-3 text-sm text-ink-700"
                     >
                       <Check className="h-4 w-4 text-bronze" />
                       {a}
@@ -136,8 +136,8 @@ export default function ApartmentDetail({
             <Reveal>
               <div>
                 <h2 className="heading-md">Localisation</h2>
-                <div className="mt-6 rounded-2xl overflow-hidden border border-bronze/20 bg-cream-50">
-                  <div className="relative h-64 bg-cream-100 grid place-items-center">
+                <div className="mt-6 rounded-2xl overflow-hidden border border-bronze/20 bg-white">
+                  <div className="relative h-64 bg-paper-100 grid place-items-center">
                     <div className="text-center">
                       <MapPin className="mx-auto h-8 w-8 text-bronze" strokeWidth={1.5} />
                       <p className="mt-3 font-display font-black text-2xl text-ink-900 uppercase">
@@ -170,7 +170,7 @@ export default function ApartmentDetail({
         </div>
       </section>
 
-      <section className="py-20 border-t border-bronze/15 bg-cream-100/50">
+      <section className="py-20 border-t border-bronze/15 bg-paper-100/60">
         <div className="container-x">
           <h2 className="heading-md text-center">Autres adresses signature.</h2>
           <div className="mt-12 grid gap-8 md:grid-cols-3">

@@ -21,7 +21,7 @@ export default function Navbar() {
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ${
         scrolled
-          ? "bg-cream-50/90 backdrop-blur-xl border-b border-bronze/15"
+          ? "bg-white/85 backdrop-blur-xl border-b border-ink-100"
           : "bg-transparent"
       }`}
     >
@@ -53,13 +53,13 @@ export default function Navbar() {
         <button
           aria-label="Menu"
           onClick={() => setOpen((v) => !v)}
-          className="lg:hidden inline-flex h-11 w-11 items-center justify-center rounded-full border border-bronze/40 text-ink-800"
+          className="lg:hidden inline-flex h-11 w-11 items-center justify-center rounded-full border border-ink-200 text-ink-800"
         >
           {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
       </div>
       {open && (
-        <div className="lg:hidden border-t border-bronze/15 bg-cream-50/95 backdrop-blur-xl">
+        <div className="lg:hidden border-t border-ink-100 bg-white/95 backdrop-blur-xl">
           <div className="container-x flex flex-col gap-5 py-8">
             {nav.map((item) => (
               <Link
@@ -71,7 +71,7 @@ export default function Navbar() {
                 {item.label}
               </Link>
             ))}
-            <div className="flex flex-col gap-3 pt-5 border-t border-bronze/15">
+            <div className="flex flex-col gap-3 pt-5 border-t border-ink-100">
               <a href={site.phoneHref} className="flex items-center gap-2 text-xs uppercase tracking-[0.28em] text-ink-700">
                 <Phone className="h-3.5 w-3.5" /> {site.phone}
               </a>

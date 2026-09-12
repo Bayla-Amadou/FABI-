@@ -67,7 +67,7 @@ export default function OwnersPage() {
               {services.map((s, i) => (
                 <Reveal key={s.title} delay={i * 0.05}>
                   <div className="flex gap-5">
-                    <div className="shrink-0 grid h-12 w-12 place-items-center rounded-full bg-cream-200/70 text-bronze">
+                    <div className="shrink-0 grid h-12 w-12 place-items-center rounded-full bg-paper-200 text-bronze">
                       <s.icon className="h-5 w-5" strokeWidth={1.5} />
                     </div>
                     <div>
@@ -82,7 +82,7 @@ export default function OwnersPage() {
         </div>
       </section>
 
-      <section className="py-16 md:py-24 bg-cream-100/70 border-y border-bronze/15">
+      <section className="py-16 md:py-24 bg-paper-100 border-y border-bronze/15">
         <div className="container-x">
           <SectionHeader
             eyebrow="Comment on travaille"
@@ -120,7 +120,7 @@ export default function OwnersPage() {
                 <MessageCircle className="h-4 w-4" /> WhatsApp
               </a>
             </div>
-            <div className="mt-12 rounded-2xl border border-bronze/25 bg-cream-50 p-8">
+            <div className="mt-12 rounded-2xl border border-bronze/25 bg-white p-8">
               <p className="font-serif italic text-xl text-ink-800 leading-snug">
                 « Avec FABI, je ne m'occupe plus de rien. Chaque mois, mes revenus tombent et je reçois un reporting clair. Une vraie tranquillité. »
               </p>
