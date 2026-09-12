@@ -48,26 +48,29 @@ export default function ApartmentDetail({
 
   return (
     <>
-      <div className="pt-28 md:pt-32 bg-ivory">
+      <div className="pt-32 md:pt-36">
         <div className="container-x">
-          <Link href="/apartments" className="inline-flex items-center gap-2 text-sm text-night-800/70 hover:text-night-800">
+          <Link href="/apartments" className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.28em] text-ink-600 hover:text-bronze">
             <ArrowLeft className="h-4 w-4" /> Retour au catalogue
           </Link>
           <div className="mt-6 flex flex-col md:flex-row md:items-end md:justify-between gap-6">
             <div>
-              <span className="eyebrow">
-                <span className="divider-gold" /> {apt.neighborhood} · {apt.city}
-              </span>
-              <h1 className="heading-lg mt-4">{apt.name}</h1>
-              <p className="mt-3 max-w-2xl lead">{apt.tagline}</p>
+              <div className="flex items-center gap-3">
+                <span className="h-px w-8 bg-bronze" />
+                <span className="text-[11px] font-medium uppercase tracking-[0.35em] text-bronze">
+                  {apt.neighborhood} <span className="dot" /> {apt.city}
+                </span>
+              </div>
+              <h1 className="heading-lg mt-5">{apt.name}</h1>
+              <p className="subtitle mt-4 max-w-2xl">{apt.tagline}</p>
             </div>
             <div className="text-right">
-              <p className="text-[10px] uppercase tracking-[0.25em] text-night-800/50">
+              <p className="text-[10px] uppercase tracking-[0.28em] text-ink-500">
                 À partir de
               </p>
-              <p className="font-display text-3xl text-night-800">
+              <p className="font-display font-black text-3xl md:text-4xl text-ink-900 mt-1">
                 {formatXOF(apt.price)}
-                <span className="ml-1 text-base text-night-800/60">/ nuit</span>
+                <span className="ml-1 text-sm font-sans uppercase tracking-widest text-ink-500">/ nuit</span>
               </p>
             </div>
           </div>
@@ -83,7 +86,6 @@ export default function ApartmentDetail({
       <section className="py-16">
         <div className="container-x grid gap-12 lg:grid-cols-3">
           <div className="lg:col-span-2 space-y-14">
-            {/* Facts */}
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
               {[
                 { icon: BedDouble, label: "Chambres", value: apt.bedrooms },
@@ -91,23 +93,22 @@ export default function ApartmentDetail({
                 { icon: Users, label: "Capacité", value: `${apt.capacity} pers.` },
                 { icon: Ruler, label: "Surface", value: `${apt.surface} m²` },
               ].map((f) => (
-                <div key={f.label} className="rounded-2xl bg-white p-5 shadow-soft">
-                  <f.icon className="h-5 w-5 text-gold-dark" />
-                  <p className="mt-4 text-xs uppercase tracking-widest text-night-800/50">
+                <div key={f.label} className="rounded-2xl border border-bronze/25 bg-cream-50 p-5">
+                  <f.icon className="h-5 w-5 text-bronze" strokeWidth={1.5} />
+                  <p className="mt-4 text-[10px] uppercase tracking-[0.28em] text-ink-500">
                     {f.label}
                   </p>
-                  <p className="mt-1 font-display text-xl text-night-800">
+                  <p className="mt-1 font-display font-black text-xl text-ink-900">
                     {f.value}
                   </p>
                 </div>
               ))}
             </div>
 
-            {/* Description */}
             <Reveal>
               <div>
                 <h2 className="heading-md">Description</h2>
-                <div className="mt-6 space-y-5 text-night-800/80 leading-relaxed">
+                <div className="mt-6 space-y-5 text-ink-700 leading-relaxed">
                   {apt.description.map((p, i) => (
                     <p key={i}>{p}</p>
                   ))}
@@ -115,7 +116,6 @@ export default function ApartmentDetail({
               </div>
             </Reveal>
 
-            {/* Amenities */}
             <Reveal>
               <div>
                 <h2 className="heading-md">Équipements</h2>
@@ -123,9 +123,9 @@ export default function ApartmentDetail({
                   {apt.amenities.map((a) => (
                     <li
                       key={a}
-                      className="flex items-center gap-3 rounded-xl border border-night-800/10 bg-white px-4 py-3 text-sm"
+                      className="flex items-center gap-3 rounded-xl border border-bronze/20 bg-cream-50 px-4 py-3 text-sm text-ink-700"
                     >
-                      <Check className="h-4 w-4 text-gold-dark" />
+                      <Check className="h-4 w-4 text-bronze" />
                       {a}
                     </li>
                   ))}
@@ -133,21 +133,20 @@ export default function ApartmentDetail({
               </div>
             </Reveal>
 
-            {/* Location */}
             <Reveal>
               <div>
                 <h2 className="heading-md">Localisation</h2>
-                <div className="mt-6 rounded-2xl overflow-hidden bg-white shadow-soft">
-                  <div className="relative h-64 bg-gradient-to-br from-night-100 via-sand-100 to-night-100 grid place-items-center text-night-800/50">
+                <div className="mt-6 rounded-2xl overflow-hidden border border-bronze/20 bg-cream-50">
+                  <div className="relative h-64 bg-cream-100 grid place-items-center">
                     <div className="text-center">
-                      <MapPin className="mx-auto h-8 w-8 text-gold-dark" />
-                      <p className="mt-3 font-display text-2xl text-night-800">
+                      <MapPin className="mx-auto h-8 w-8 text-bronze" strokeWidth={1.5} />
+                      <p className="mt-3 font-display font-black text-2xl text-ink-900 uppercase">
                         {apt.location.label}
                       </p>
                     </div>
                   </div>
                   <div className="p-6">
-                    <p className="text-sm text-night-800/70 leading-relaxed">
+                    <p className="text-sm text-ink-700 leading-relaxed">
                       {apt.location.description}
                     </p>
                   </div>
@@ -162,7 +161,7 @@ export default function ApartmentDetail({
               href={wa}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn w-full bg-emerald-500 text-white hover:bg-emerald-600"
+              className="btn w-full bg-emerald-600 text-white hover:bg-emerald-700"
             >
               <MessageCircle className="h-4 w-4" />
               WhatsApp direct
@@ -171,11 +170,10 @@ export default function ApartmentDetail({
         </div>
       </section>
 
-      {/* Similar */}
-      <section className="py-20 bg-sand-100">
+      <section className="py-20 border-t border-bronze/15 bg-cream-100/50">
         <div className="container-x">
-          <h2 className="heading-md">Autres adresses signature.</h2>
-          <div className="mt-10 grid gap-8 md:grid-cols-3">
+          <h2 className="heading-md text-center">Autres adresses signature.</h2>
+          <div className="mt-12 grid gap-8 md:grid-cols-3">
             {similar.map((a, i) => (
               <ApartmentCard key={a.slug} apartment={a} index={i} />
             ))}

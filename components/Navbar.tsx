@@ -21,61 +21,61 @@ export default function Navbar() {
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ${
         scrolled
-          ? "bg-ivory/85 backdrop-blur-lg shadow-soft"
+          ? "bg-cream-50/90 backdrop-blur-xl border-b border-bronze/15"
           : "bg-transparent"
       }`}
     >
       <div className="container-x flex items-center justify-between py-4 md:py-5">
-        <Logo variant={scrolled ? "dark" : "dark"} />
-        <nav className="hidden lg:flex items-center gap-8">
+        <Logo variant="dark" />
+        <nav className="hidden lg:flex items-center gap-9">
           {nav.map((item) => (
             <Link
               key={item.href}
               href={item.href}
-              className="text-sm font-medium text-night-800/80 hover:text-night-800 transition-colors"
+              className="text-[11px] font-medium uppercase tracking-[0.28em] text-ink-700 hover:text-bronze transition-colors"
             >
               {item.label}
             </Link>
           ))}
         </nav>
-        <div className="hidden lg:flex items-center gap-3">
+        <div className="hidden lg:flex items-center gap-4">
           <a
             href={site.phoneHref}
-            className="flex items-center gap-2 text-sm text-night-800/80 hover:text-night-800 transition-colors"
+            className="hidden xl:flex items-center gap-2 text-[11px] uppercase tracking-[0.22em] text-ink-700 hover:text-bronze"
           >
-            <Phone className="h-4 w-4" />
+            <Phone className="h-3.5 w-3.5" />
             {site.phone}
           </a>
-          <Link href="/apartments" className="btn-gold text-xs">
+          <Link href="/apartments" className="btn-bronze !py-2.5 !px-6">
             Réserver
           </Link>
         </div>
         <button
           aria-label="Menu"
           onClick={() => setOpen((v) => !v)}
-          className="lg:hidden inline-flex h-10 w-10 items-center justify-center rounded-full border border-night-800/15 text-night-800"
+          className="lg:hidden inline-flex h-11 w-11 items-center justify-center rounded-full border border-bronze/40 text-ink-800"
         >
           {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
         </button>
       </div>
       {open && (
-        <div className="lg:hidden border-t border-night-800/10 bg-ivory/95 backdrop-blur-lg">
-          <div className="container-x flex flex-col gap-4 py-6">
+        <div className="lg:hidden border-t border-bronze/15 bg-cream-50/95 backdrop-blur-xl">
+          <div className="container-x flex flex-col gap-5 py-8">
             {nav.map((item) => (
               <Link
                 key={item.href}
                 href={item.href}
                 onClick={() => setOpen(false)}
-                className="text-base font-medium text-night-800"
+                className="text-xs font-medium uppercase tracking-[0.3em] text-ink-800"
               >
                 {item.label}
               </Link>
             ))}
-            <div className="flex flex-col gap-3 pt-4 border-t border-night-800/10">
-              <a href={site.phoneHref} className="flex items-center gap-2 text-sm text-night-800/80">
-                <Phone className="h-4 w-4" /> {site.phone}
+            <div className="flex flex-col gap-3 pt-5 border-t border-bronze/15">
+              <a href={site.phoneHref} className="flex items-center gap-2 text-xs uppercase tracking-[0.28em] text-ink-700">
+                <Phone className="h-3.5 w-3.5" /> {site.phone}
               </a>
-              <Link href="/apartments" onClick={() => setOpen(false)} className="btn-gold w-full">
+              <Link href="/apartments" onClick={() => setOpen(false)} className="btn-bronze w-full">
                 Réserver
               </Link>
             </div>

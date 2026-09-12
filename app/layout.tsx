@@ -6,22 +6,22 @@ import WhatsAppButton from "@/components/WhatsAppButton";
 
 export const metadata: Metadata = {
   title: {
-    default: "FABI Conciergerie — Séjours d'exception au Sénégal",
+    default: "FABI Conciergerie — L'art de vous accompagner",
     template: "%s | FABI Conciergerie",
   },
   description:
-    "FABI Conciergerie sélectionne, gère et sublime des appartements haut de gamme au Sénégal. Séjours sur-mesure pour voyageurs et gestion clé-en-main pour propriétaires.",
+    "FABI Conciergerie, basée à Dakar, accompagne voyageurs et propriétaires au Sénégal. Location d'appartements, transfert aéroport, chauffeur privé et gestion locative haut de gamme.",
   keywords: [
-    "conciergerie Sénégal",
-    "location courte durée Dakar",
+    "conciergerie Dakar",
+    "location courte durée Sénégal",
     "appartements Almadies",
     "gestion locative Sénégal",
-    "Airbnb Dakar",
+    "FABI Conciergerie",
   ],
   openGraph: {
-    title: "FABI Conciergerie — Séjours d'exception au Sénégal",
+    title: "FABI Conciergerie — L'art de vous accompagner",
     description:
-      "Appartements soigneusement sélectionnés et conciergerie premium au Sénégal.",
+      "Voyageurs et propriétaires : proximité, fiabilité, excellence à Dakar.",
     type: "website",
     locale: "fr_FR",
   },
@@ -42,7 +42,7 @@ export default function RootLayout({
           crossOrigin="anonymous"
         />
         <link
-          href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap"
           rel="stylesheet"
         />
       </head>
