@@ -19,7 +19,7 @@ export default function PaymentErrorPage({
           <span className="text-[11px] font-medium uppercase tracking-[0.35em] text-bronze">Paiement non abouti</span>
           <span className="h-px w-8 bg-bronze" />
         </div>
-        <h1 className="heading-xl mt-6">Une erreur est survenue.</h1>
+        <h1 className="heading-xl mt-6">Une erreur est survenue</h1>
         <p className="subtitle mt-6">
           Votre paiement n'a pas été confirmé. Aucun montant n'a été débité. Vous pouvez réessayer ou nous contacter directement.
         </p>

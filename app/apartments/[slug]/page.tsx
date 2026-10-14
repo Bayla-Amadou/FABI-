@@ -172,7 +172,7 @@ export default function ApartmentDetail({
 
       <section className="py-20 border-t border-bronze/15 bg-paper-100/60">
         <div className="container-x">
-          <h2 className="heading-md text-center">Autres adresses signature.</h2>
+          <h2 className="heading-md text-center">Autres adresses signature</h2>
           <div className="mt-12 grid gap-8 md:grid-cols-3">
             {similar.map((a, i) => (
               <ApartmentCard key={a.slug} apartment={a} index={i} />

@@ -41,7 +41,7 @@ export default function OwnersPage() {
     <>
       <PageHero
         eyebrow="Pour les propriétaires"
-        title="Votre bien, notre engagement."
+        title="Votre bien, notre engagement"
         description="Mise en valeur du logement, diffusion des annonces, gestion des réservations et accueil des voyageurs : nous suivons chaque étape."
       />
 
@@ -59,7 +59,7 @@ export default function OwnersPage() {
         <div className="container-x">
           <SectionHeader
             eyebrow="Notre accompagnement"
-            title="Une gestion clé-en-main, orientée résultats."
+            title="Une gestion clé-en-main, orientée résultats"
             description="Nous unissons rigueur opérationnelle et exigence hôtelière pour révéler le plein potentiel de votre bien."
           />
           <div className="mt-14 mx-auto max-w-6xl card-bronze">
@@ -86,7 +86,7 @@ export default function OwnersPage() {
         <div className="container-x">
           <SectionHeader
             eyebrow="Comment on travaille"
-            title="Cinq étapes. Zéro friction."
+            title="Cinq étapes · Zéro friction"
             description="Un processus éprouvé, transparent, pensé pour vous libérer complètement."
           />
           <div className="mt-14 grid gap-8 md:grid-cols-2 lg:grid-cols-5">
@@ -110,7 +110,7 @@ export default function OwnersPage() {
               <span className="h-px w-8 bg-bronze" />
               <span className="text-[11px] font-medium uppercase tracking-[0.35em] text-bronze">Passons à l'action</span>
             </div>
-            <h2 className="heading-lg mt-6">Confiez-nous votre appartement.</h2>
+            <h2 className="heading-lg mt-6">Confiez-nous votre appartement</h2>
             <p className="subtitle mt-6">Vous ne faites qu'attendre et recevoir vos revenus. Nous nous occupons du reste.</p>
             <div className="mt-8 flex flex-wrap gap-4">
               <a href={site.bookACallHref} target="_blank" rel="noopener noreferrer" className="btn-bronze">

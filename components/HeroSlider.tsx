@@ -31,7 +31,7 @@ export default function HeroSlider() {
             <span className="eyebrow">Dakar <span className="dot" /> Sénégal</span>
           </div>
           <h1 className="heading-hero mt-8">
-            L'art de vous accompagner.
+            L'art de vous accompagner
           </h1>
           <p className="subtitle mt-8 max-w-xl mx-auto lg:mx-0">
             Une conciergerie basée à Dakar, dédiée aux voyageurs qui cherchent

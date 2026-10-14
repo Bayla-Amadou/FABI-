@@ -15,7 +15,7 @@ export default function ApartmentsPage() {
     <>
       <PageHero
         eyebrow="Catalogue FABI"
-        title="Nos appartements au Sénégal."
+        title="Nos appartements au Sénégal"
         description="Une collection intime d'adresses signature, choisies pour leur emplacement, leur design et leur âme."
       />
       <section className="py-16 md:py-20">

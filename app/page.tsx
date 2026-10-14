@@ -48,7 +48,7 @@ export default function HomePage() {
         <div className="container-x">
           <SectionHeader
             eyebrow="Qui sommes-nous"
-            title="FABI en quelques mots."
+            title="FABI en quelques mots"
           />
           <Reveal delay={0.15}>
             <div className="mt-14 mx-auto max-w-3xl card-bronze text-center">
@@ -84,7 +84,7 @@ export default function HomePage() {
         <div className="container-x">
           <SectionHeader
             eyebrow="Nos adresses"
-            title="Des appartements pensés comme des refuges."
+            title="Des appartements pensés comme des refuges"
             description="Une sélection intime, entre Dakar, la Corniche et la Petite Côte."
           />
           <div className="mt-16 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
@@ -110,7 +110,7 @@ export default function HomePage() {
         <div className="container-x">
           <SectionHeader
             eyebrow="Pour les voyageurs"
-            title="Votre séjour, pensé dans les détails."
+            title="Votre séjour, pensé dans les détails"
             description="Location d'appartements, transfert aéroport, chauffeur privé et services de conciergerie : tout est organisé pour faciliter votre séjour à Dakar."
           />
           <div className="mt-14 mx-auto max-w-5xl card-bronze">
@@ -153,7 +153,7 @@ export default function HomePage() {
         <div className="container-x">
           <SectionHeader
             eyebrow="Pour les propriétaires"
-            title="Votre bien, notre engagement."
+            title="Votre bien, notre engagement"
             description="Mise en valeur du logement, diffusion des annonces, gestion des réservations et accueil des voyageurs : nous suivons chaque étape."
           />
           <div className="mt-14 mx-auto max-w-5xl card-bronze">
@@ -199,7 +199,7 @@ export default function HomePage() {
         <div className="container-x">
           <SectionHeader
             eyebrow="Notre promesse"
-            title="Une expérience soignée, fiable et entièrement personnalisée."
+            title="Une expérience soignée, fiable et entièrement personnalisée"
           />
           <Reveal delay={0.2}>
             <div className="mt-14 mx-auto max-w-2xl text-center">

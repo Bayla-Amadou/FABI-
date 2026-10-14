@@ -25,9 +25,9 @@ export default function Navbar() {
           : "bg-transparent"
       }`}
     >
-      <div className="container-x flex items-center justify-between py-4 md:py-5">
-        <Logo variant="dark" />
-        <nav className="hidden lg:flex items-center gap-9">
+      <div className="mx-auto w-full max-w-[1600px] px-4 md:px-8 flex items-center justify-between py-3 md:py-4 gap-8">
+        <Logo variant="dark" className="shrink-0 -ml-2" />
+        <nav className="hidden lg:flex items-center gap-9 flex-1 justify-center">
           {nav.map((item) => (
             <Link
               key={item.href}

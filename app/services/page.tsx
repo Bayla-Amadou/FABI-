@@ -36,7 +36,7 @@ export default function ServicesPage() {
     <>
       <PageHero
         eyebrow="Pour les voyageurs"
-        title="Votre séjour, pensé dans les détails."
+        title="Votre séjour, pensé dans les détails"
         description="Location d'appartements, transfert aéroport, chauffeur privé et services de conciergerie : tout est organisé pour faciliter votre séjour à Dakar."
       />
 

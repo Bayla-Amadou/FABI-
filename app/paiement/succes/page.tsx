@@ -19,7 +19,7 @@ export default function PaymentSuccessPage({
           <span className="text-[11px] font-medium uppercase tracking-[0.35em] text-bronze">Paiement confirmé</span>
           <span className="h-px w-8 bg-bronze" />
         </div>
-        <h1 className="heading-xl mt-6">Merci pour votre réservation.</h1>
+        <h1 className="heading-xl mt-6">Merci pour votre réservation</h1>
         <p className="subtitle mt-6">
           Un conseiller FABI vous contacte dans les prochaines heures pour finaliser votre séjour.
         </p>

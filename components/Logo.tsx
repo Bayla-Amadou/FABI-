@@ -14,10 +14,10 @@ export default function Logo({
       <Image
         src={src}
         alt="FABI Conciergerie"
-        width={200}
-        height={125}
+        width={240}
+        height={150}
         priority
-        className="h-12 md:h-14 w-auto"
+        className="h-16 md:h-20 w-auto"
       />
     </Link>
   );

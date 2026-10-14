@@ -15,7 +15,7 @@ export default function ContactPage() {
     <>
       <PageHero
         eyebrow="Notre promesse"
-        title="Parlons de votre besoin."
+        title="Parlons de votre besoin"
         description="Voyageur ou propriétaire ? Notre équipe vous répond en français, avec attention et rapidité."
       />
 
@@ -56,7 +56,7 @@ export default function ContactPage() {
           <div className="lg:col-span-3">
             <Reveal>
               <form className="card-bronze">
-                <h2 className="heading-md">Écrivez-nous.</h2>
+                <h2 className="heading-md">Écrivez-nous</h2>
                 <p className="mt-3 font-serif italic text-lg text-ink-600">Nous vous répondons sous 24h.</p>
                 <div className="mt-8 grid grid-cols-2 gap-4">
                   {[
