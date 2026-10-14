@@ -4,9 +4,12 @@ import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import {
   X, ChevronLeft, Loader2, CheckCircle2, AlertTriangle, Smartphone,
-  CreditCard, ScanLine, ExternalLink,
+  ScanLine, ExternalLink,
 } from "lucide-react";
 import { Apartment, formatXOF } from "@/lib/apartments";
+import {
+  WaveLogo, OrangeMoneyLogo, FreeMoneyLogo, WizallLogo, KpayLogo, CardLogo,
+} from "./operators/Logos";
 
 type Props = {
   apartment: Apartment;
@@ -24,60 +27,17 @@ type Operator = {
   id: "WAVE" | "ORANGE_MONEY" | "CREDIT_CARD" | "FREE_MONEY" | "WIZALL" | "KPAY";
   label: string;
   sublabel: string;
-  bg: string;
-  text: string;
-  Icon: React.ReactNode;
+  Logo: React.ComponentType<{ className?: string }>;
+  wide?: boolean;
 };
 
 const OPERATORS: Operator[] = [
-  {
-    id: "WAVE",
-    label: "Wave",
-    sublabel: "Scan QR ou deep link",
-    bg: "bg-[#1DC8F2]",
-    text: "text-white",
-    Icon: <span className="font-black italic text-xl">W</span>,
-  },
-  {
-    id: "ORANGE_MONEY",
-    label: "Orange Money",
-    sublabel: "Maxit · OM",
-    bg: "bg-[#FF7900]",
-    text: "text-white",
-    Icon: <span className="font-black text-xs tracking-tight">OM</span>,
-  },
-  {
-    id: "CREDIT_CARD",
-    label: "Carte bancaire",
-    sublabel: "Visa · Mastercard",
-    bg: "bg-ink-900",
-    text: "text-white",
-    Icon: <CreditCard className="h-5 w-5" />,
-  },
-  {
-    id: "FREE_MONEY",
-    label: "Free Money",
-    sublabel: "Validation push",
-    bg: "bg-[#CC0033]",
-    text: "text-white",
-    Icon: <span className="font-black text-xs">FM</span>,
-  },
-  {
-    id: "WIZALL",
-    label: "Wizall",
-    sublabel: "Validation push",
-    bg: "bg-[#F7A600]",
-    text: "text-ink-900",
-    Icon: <span className="font-black text-xs">WZ</span>,
-  },
-  {
-    id: "KPAY",
-    label: "Kpay",
-    sublabel: "Validation push",
-    bg: "bg-[#6A1B9A]",
-    text: "text-white",
-    Icon: <span className="font-black text-xs">KP</span>,
-  },
+  { id: "WAVE", label: "Wave", sublabel: "Scan QR ou deep link", Logo: WaveLogo },
+  { id: "ORANGE_MONEY", label: "Orange Money", sublabel: "Maxit · OM", Logo: OrangeMoneyLogo },
+  { id: "CREDIT_CARD", label: "Carte bancaire", sublabel: "Visa · Mastercard", Logo: CardLogo, wide: true },
+  { id: "FREE_MONEY", label: "Free Money", sublabel: "Validation push", Logo: FreeMoneyLogo },
+  { id: "WIZALL", label: "Wizall", sublabel: "Validation push", Logo: WizallLogo },
+  { id: "KPAY", label: "Kpay", sublabel: "Validation push", Logo: KpayLogo },
 ];
 
 type DirectResponse = {
@@ -275,9 +235,7 @@ export default function PaymentModal({
                     onClick={() => handlePay(op)}
                     className="group relative rounded-2xl border border-ink-100 bg-white p-4 text-left hover:border-bronze hover:shadow-card transition disabled:opacity-50"
                   >
-                    <div className={`inline-flex h-10 w-10 items-center justify-center rounded-xl ${op.bg} ${op.text}`}>
-                      {op.Icon}
-                    </div>
+                    <op.Logo className={op.wide ? "h-10 w-auto" : "h-10 w-10"} />
                     <p className="mt-3 font-display font-bold text-sm uppercase text-ink-900">
                       {op.label}
                     </p>
