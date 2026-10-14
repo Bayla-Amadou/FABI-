@@ -25,7 +25,7 @@ app/
   contact/page.tsx             # Contact
 components/
   Navbar, Footer, Logo, HeroSlider, ApartmentCard, Gallery,
-  BookingForm, OwnerForm, WhatsAppButton, Reveal, SectionHeader, PageHero
+  BookingSidebar, OwnerForm, WhatsAppButton, Reveal, SectionHeader, PageHero
 lib/
   site.ts                      # Configuration (contacts, WhatsApp, navigation)
   apartments.ts                # Données des appartements (à remplacer par un CMS)

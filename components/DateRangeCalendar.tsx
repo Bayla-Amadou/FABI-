@@ -128,37 +128,37 @@ export default function DateRangeCalendar({
   const canPrev = cursor > startOfMonth(today);
 
   return (
-    <div className="rounded-2xl border border-bronze/25 bg-white p-4 md:p-6">
+    <div>
       {/* Nav */}
-      <div className="flex items-center justify-between mb-5">
+      <div className="flex items-center justify-between mb-4">
         <button
           type="button"
           onClick={() => canPrev && setCursor(addMonths(cursor, -1))}
           disabled={!canPrev}
           aria-label="Mois précédent"
-          className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-bronze/30 text-bronze disabled:opacity-30 disabled:cursor-not-allowed hover:bg-bronze hover:text-white transition"
+          className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-bronze/30 text-bronze disabled:opacity-30 disabled:cursor-not-allowed hover:bg-bronze hover:text-white transition"
         >
           <ChevronLeft className="h-4 w-4" />
         </button>
-        <div className="flex items-center gap-6 text-[11px] uppercase tracking-[0.2em] text-ink-500">
-          <span className="inline-flex items-center gap-2">
-            <span className="h-2 w-2 rounded-full bg-emerald-500" /> Disponible
+        <div className="flex items-center gap-4 text-[9px] uppercase tracking-[0.2em] text-ink-500">
+          <span className="inline-flex items-center gap-1.5">
+            <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" /> Dispo
           </span>
-          <span className="inline-flex items-center gap-2">
-            <span className="h-2 w-2 rounded-full bg-red-400" /> Occupé
+          <span className="inline-flex items-center gap-1.5">
+            <span className="h-1.5 w-1.5 rounded-full bg-red-400" /> Occupé
           </span>
         </div>
         <button
           type="button"
           onClick={() => setCursor(addMonths(cursor, 1))}
           aria-label="Mois suivant"
-          className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-bronze/30 text-bronze hover:bg-bronze hover:text-white transition"
+          className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-bronze/30 text-bronze hover:bg-bronze hover:text-white transition"
         >
           <ChevronRight className="h-4 w-4" />
         </button>
       </div>
 
-      <div className={`grid gap-8 ${months > 1 ? "md:grid-cols-2" : "grid-cols-1"}`}>
+      <div className={`grid gap-6 ${months > 1 ? "md:grid-cols-2" : "grid-cols-1"}`}>
         {monthsToShow.map((m) => (
           <MonthView
             key={m.toISOString()}
@@ -175,39 +175,19 @@ export default function DateRangeCalendar({
         ))}
       </div>
 
-      {/* Status line */}
-      <div className="mt-5 pt-4 border-t border-ink-100 flex flex-wrap items-center justify-between gap-3 text-xs text-ink-600">
-        <div>
-          {!checkIn && <span>Choisissez votre date d'arrivée</span>}
-          {checkIn && !checkOut && (
-            <span>
-              Arrivée : <strong className="text-ink-900">{formatPretty(checkIn)}</strong> — choisissez votre départ
-            </span>
-          )}
-          {checkIn && checkOut && (
-            <span>
-              <strong className="text-ink-900">{formatPretty(checkIn)}</strong> →{" "}
-              <strong className="text-ink-900">{formatPretty(checkOut)}</strong>{" "}
-              · {diffDays(checkIn, checkOut)} nuit{diffDays(checkIn, checkOut) > 1 ? "s" : ""}
-            </span>
-          )}
-        </div>
-        {(checkIn || checkOut) && (
+      {(checkIn || checkOut) && (
+        <div className="mt-3 flex justify-end">
           <button
             type="button"
             onClick={() => onChange({ checkIn: null, checkOut: null })}
-            className="text-[11px] uppercase tracking-[0.25em] text-bronze hover:text-bronze-dark"
+            className="text-[10px] uppercase tracking-[0.25em] text-bronze hover:text-bronze-dark"
           >
             Réinitialiser
           </button>
-        )}
-      </div>
+        </div>
+      )}
     </div>
   );
-}
-
-function formatPretty(d: Date) {
-  return `${d.getDate()} ${MONTH_FR[d.getMonth()].toLowerCase()} ${d.getFullYear()}`;
 }
 
 function MonthView({
@@ -256,13 +236,13 @@ function MonthView({
 
   return (
     <div>
-      <p className="text-center font-display font-bold text-base uppercase tracking-wider text-ink-900 mb-4">
+      <p className="text-center font-display font-bold text-sm uppercase tracking-wider text-ink-900 mb-3">
         {MONTH_FR[month.getMonth()]} {month.getFullYear()}
       </p>
-      <div className="grid grid-cols-7 gap-1 text-center text-[10px] font-medium uppercase tracking-widest text-ink-400 mb-2">
+      <div className="grid grid-cols-7 gap-0.5 text-center text-[9px] font-medium uppercase tracking-widest text-ink-400 mb-1">
         {WEEKDAYS_FR.map((d, i) => <span key={i}>{d}</span>)}
       </div>
-      <div className="grid grid-cols-7 gap-1">
+      <div className="grid grid-cols-7 gap-0.5">
         {cells.map((d, i) => {
           if (!d) return <span key={i} />;
           const dStr = fmt(d);
@@ -275,7 +255,7 @@ function MonthView({
           const disabled = past || blocked;
 
           let cls =
-            "relative h-10 w-full rounded-full text-xs font-medium transition flex items-center justify-center ";
+            "relative h-9 w-full rounded-full text-xs font-medium transition flex items-center justify-center ";
           if (past) {
             cls += "text-ink-200 line-through cursor-not-allowed";
           } else if (blocked) {

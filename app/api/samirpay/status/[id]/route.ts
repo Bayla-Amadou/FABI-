@@ -11,7 +11,7 @@ export async function GET(
     const data = await getTransactionStatus(params.id);
     return NextResponse.json(data);
   } catch (e) {
-    const message = e instanceof Error ? e.message : "Erreur SamirPay";
+    const message = e instanceof Error ? e.message : "Erreur paiement";
     return NextResponse.json({ error: message }, { status: 502 });
   }
 }

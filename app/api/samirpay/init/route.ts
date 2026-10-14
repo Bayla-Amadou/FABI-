@@ -100,7 +100,7 @@ export async function POST(req: Request) {
       redirectUrl: payment.urlTransaction,
     });
   } catch (e) {
-    const message = e instanceof Error ? e.message : "Erreur SamirPay";
+    const message = e instanceof Error ? e.message : "Erreur paiement";
     return NextResponse.json({ error: message }, { status: 502 });
   }
 }

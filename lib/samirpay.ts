@@ -71,10 +71,70 @@ export async function initPayment(input: InitPaymentInput): Promise<InitPaymentR
   if (!res.ok) {
     const message =
       (data && (data.message || data.errorMessage)) ||
-      `SamirPay initPayment failed (HTTP ${res.status})`;
+      `Payment init failed (HTTP ${res.status})`;
     throw new Error(message);
   }
   return data as InitPaymentResponse;
+}
+
+export type DirectPaymentInput = InitPaymentInput & {
+  operatorName:
+    | "WAVE"
+    | "WAVE_CI"
+    | "ORANGE_MONEY"
+    | "CREDIT_CARD"
+    | "WIZALL"
+    | "FREE_MONEY"
+    | "KPAY";
+};
+
+export type DirectPaymentResponse = {
+  success: boolean;
+  data: {
+    url: string | null;
+    transactionId: string;
+    urls: { MAXIT?: string; OM?: string } | null;
+    qrCode: string | null; // base64 PNG (ORANGE_MONEY only)
+    paymentMode: "REDIRECT" | "PUSH";
+    instruction: string;
+  };
+};
+
+/**
+ * Cashin Direct — pays via the chosen operator without the SamirPay hosted
+ * selector page. Returns an operator-specific response:
+ *  - WAVE / WAVE_CI    → paymentMode=REDIRECT, url  (deep link / QR)
+ *  - ORANGE_MONEY      → paymentMode=REDIRECT, qrCode (PNG b64) + urls
+ *  - CREDIT_CARD       → paymentMode=REDIRECT, url  (hosted card page)
+ *  - WIZALL/FREE/KPAY  → paymentMode=PUSH, no link (poll status)
+ */
+export async function initDirectPayment(input: DirectPaymentInput): Promise<DirectPaymentResponse> {
+  const body: Record<string, unknown> = {
+    amount: String(input.amount),
+    operatorName: input.operatorName,
+    currency: "XOF",
+  };
+  if (input.orderId) body.orderId = input.orderId;
+  if (input.description) body.description = input.description;
+  if (input.callBackUrl) body.callBackUrl = input.callBackUrl;
+  if (input.successUrl) body.successUrl = input.successUrl;
+  if (input.errorUrl) body.errorUrl = input.errorUrl;
+  if (input.telephone) body.telephone = input.telephone;
+
+  const res = await fetch(`${BASE}/api/tiers/direct/initPayment`, {
+    method: "POST",
+    headers: headers(),
+    body: JSON.stringify(body),
+    cache: "no-store",
+  });
+  const data = await res.json().catch(() => null);
+  if (!res.ok || data?.success === false) {
+    const message =
+      (data && (data.errorMessage || data.message)) ||
+      `Direct payment init failed (HTTP ${res.status})`;
+    throw new Error(message);
+  }
+  return data as DirectPaymentResponse;
 }
 
 export async function getTransactionStatus(transactionId: string) {
@@ -84,7 +144,7 @@ export async function getTransactionStatus(transactionId: string) {
   );
   const data = await res.json().catch(() => null);
   if (!res.ok) {
-    throw new Error(`SamirPay status failed (HTTP ${res.status})`);
+    throw new Error(`Payment status failed (HTTP ${res.status})`);
   }
   return data as { transactionId: string; status: string };
 }

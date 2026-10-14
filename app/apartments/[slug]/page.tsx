@@ -12,7 +12,7 @@ import {
   ArrowLeft,
 } from "lucide-react";
 import Gallery from "@/components/Gallery";
-import BookingForm from "@/components/BookingForm";
+import BookingSidebar from "@/components/BookingSidebar";
 import Reveal from "@/components/Reveal";
 import ApartmentCard from "@/components/ApartmentCard";
 import { apartments, findApartment, formatXOF } from "@/lib/apartments";
@@ -155,8 +155,8 @@ export default function ApartmentDetail({
             </Reveal>
           </div>
 
-          <aside className="lg:sticky lg:top-28 h-max space-y-4">
-            <BookingForm apartment={apt} />
+          <div className="space-y-4">
+            <BookingSidebar apartment={apt} />
             <a
               href={wa}
               target="_blank"
@@ -164,9 +164,9 @@ export default function ApartmentDetail({
               className="btn w-full bg-emerald-600 text-white hover:bg-emerald-700"
             >
               <MessageCircle className="h-4 w-4" />
-              WhatsApp direct
+              Discuter sur WhatsApp
             </a>
-          </aside>
+          </div>
         </div>
       </section>
 

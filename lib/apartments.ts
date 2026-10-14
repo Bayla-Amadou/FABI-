@@ -20,6 +20,14 @@ export type Apartment = {
   featured?: boolean;
   /** Blocked date ranges (both bounds inclusive) in YYYY-MM-DD. */
   unavailable?: { from: string; to: string }[];
+  /** Check-in time, 24h format (e.g. "15:00"). */
+  checkInTime?: string;
+  /** Check-out time, 24h format (e.g. "11:00"). */
+  checkOutTime?: string;
+  /** Optional cleaning fee in XOF (one-off). */
+  cleaningFee?: number;
+  /** Minimum nights required to book. */
+  minNights?: number;
 };
 
 const U = (id: string, w = 1600) =>
@@ -70,6 +78,10 @@ export const apartments: Apartment[] = [
       U("photo-1560448204-e02f11c3d0e2"),
     ],
     featured: true,
+    checkInTime: "15:00",
+    checkOutTime: "11:00",
+    cleaningFee: 25000,
+    minNights: 2,
     unavailable: [
       { from: "2026-10-18", to: "2026-10-24" },
       { from: "2026-11-02", to: "2026-11-05" },
@@ -121,6 +133,10 @@ export const apartments: Apartment[] = [
       U("photo-1600210492486-724fe5c67fb0"),
     ],
     featured: true,
+    checkInTime: "15:00",
+    checkOutTime: "11:00",
+    cleaningFee: 25000,
+    minNights: 2,
     unavailable: [
       { from: "2026-10-16", to: "2026-10-20" },
       { from: "2026-11-07", to: "2026-11-12" },
@@ -172,6 +188,10 @@ export const apartments: Apartment[] = [
       U("photo-1522444195799-478538b28823"),
     ],
     featured: true,
+    checkInTime: "15:00",
+    checkOutTime: "11:00",
+    cleaningFee: 25000,
+    minNights: 2,
     unavailable: [
       { from: "2026-10-20", to: "2026-10-27" },
       { from: "2026-11-10", to: "2026-11-15" },
