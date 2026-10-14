@@ -18,6 +18,8 @@ export type Apartment = {
   };
   images: string[];
   featured?: boolean;
+  /** Blocked date ranges (both bounds inclusive) in YYYY-MM-DD. */
+  unavailable?: { from: string; to: string }[];
 };
 
 const U = (id: string, w = 1600) =>
@@ -68,6 +70,12 @@ export const apartments: Apartment[] = [
       U("photo-1560448204-e02f11c3d0e2"),
     ],
     featured: true,
+    unavailable: [
+      { from: "2026-10-18", to: "2026-10-24" },
+      { from: "2026-11-02", to: "2026-11-05" },
+      { from: "2026-11-14", to: "2026-11-20" },
+      { from: "2026-12-20", to: "2027-01-05" },
+    ],
   },
   {
     slug: "penthouse-corniche",
@@ -113,6 +121,12 @@ export const apartments: Apartment[] = [
       U("photo-1600210492486-724fe5c67fb0"),
     ],
     featured: true,
+    unavailable: [
+      { from: "2026-10-16", to: "2026-10-20" },
+      { from: "2026-11-07", to: "2026-11-12" },
+      { from: "2026-11-25", to: "2026-12-02" },
+      { from: "2026-12-22", to: "2027-01-08" },
+    ],
   },
   {
     slug: "suite-saly-oceane",
@@ -158,6 +172,11 @@ export const apartments: Apartment[] = [
       U("photo-1522444195799-478538b28823"),
     ],
     featured: true,
+    unavailable: [
+      { from: "2026-10-20", to: "2026-10-27" },
+      { from: "2026-11-10", to: "2026-11-15" },
+      { from: "2026-12-18", to: "2027-01-04" },
+    ],
   },
 ];
 

@@ -53,6 +53,25 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "Montant invalide" }, { status: 400 });
   }
 
+  // Verify no overlap with blocked nights
+  if (apt && body.checkIn && body.checkOut && apt.unavailable?.length) {
+    const start = new Date(body.checkIn);
+    const end = new Date(body.checkOut);
+    const cur = new Date(start);
+    while (cur < end) {
+      const s = cur.toISOString().slice(0, 10);
+      for (const r of apt.unavailable) {
+        if (s >= r.from && s <= r.to) {
+          return NextResponse.json(
+            { error: "Un ou plusieurs jours sélectionnés ne sont plus disponibles." },
+            { status: 409 }
+          );
+        }
+      }
+      cur.setDate(cur.getDate() + 1);
+    }
+  }
+
   const orderId = `FABI-${Date.now()}-${Math.random().toString(36).slice(2, 8).toUpperCase()}`;
   const origin = new URL(req.url).origin;
 
