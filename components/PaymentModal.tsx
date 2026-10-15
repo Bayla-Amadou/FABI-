@@ -33,10 +33,10 @@ type Operator = {
 
 const OPERATORS: Operator[] = [
   { id: "WAVE", label: "Wave", sublabel: "Scan QR ou deep link", Logo: WaveLogo },
-  { id: "ORANGE_MONEY", label: "Orange Money", sublabel: "Maxit · OM", Logo: OrangeMoneyLogo },
+  { id: "ORANGE_MONEY", label: "Orange Money", sublabel: "Maxit · OM", Logo: OrangeMoneyLogo, wide: true },
   { id: "CREDIT_CARD", label: "Carte bancaire", sublabel: "Visa · Mastercard", Logo: CardLogo, wide: true },
-  { id: "FREE_MONEY", label: "Free Money", sublabel: "Validation push", Logo: FreeMoneyLogo },
-  { id: "WIZALL", label: "Wizall", sublabel: "Validation push", Logo: WizallLogo },
+  { id: "FREE_MONEY", label: "Free Money", sublabel: "Validation push", Logo: FreeMoneyLogo, wide: true },
+  { id: "WIZALL", label: "Wizall Money", sublabel: "Validation push", Logo: WizallLogo },
   { id: "KPAY", label: "Kpay", sublabel: "Validation push", Logo: KpayLogo },
 ];
 
@@ -235,7 +235,9 @@ export default function PaymentModal({
                     onClick={() => handlePay(op)}
                     className="group relative rounded-2xl border border-ink-100 bg-white p-4 text-left hover:border-bronze hover:shadow-card transition disabled:opacity-50"
                   >
-                    <op.Logo className={op.wide ? "h-10 w-auto" : "h-10 w-10"} />
+                    <div className="h-12 flex items-center">
+                      <op.Logo className={op.wide ? "max-h-10 w-auto" : "h-12 w-12"} />
+                    </div>
                     <p className="mt-3 font-display font-bold text-sm uppercase text-ink-900">
                       {op.label}
                     </p>
@@ -285,8 +287,8 @@ function ActionPanel({
     <div>
       {/* Instruction */}
       <div className="rounded-2xl border border-bronze/25 bg-paper-100 p-5 text-center">
-        <div className={`mx-auto inline-flex h-14 w-14 items-center justify-center rounded-2xl ${operator.bg} ${operator.text}`}>
-          {operator.Icon}
+        <div className="mx-auto inline-flex items-center justify-center h-16">
+          <operator.Logo className={operator.wide ? "max-h-14 w-auto" : "h-16 w-16 rounded-xl"} />
         </div>
         <h4 className="mt-4 font-display font-bold text-xl uppercase text-ink-900">
           {isWave && "Payer avec Wave"}
