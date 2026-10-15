@@ -6,9 +6,10 @@ import { motion, AnimatePresence } from "framer-motion";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 
 const slides = [
-  "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2400&q=80",
-  "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=2400&q=80",
-  "https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=2400&q=80",
+  "/apartments/mamelles/1-salon.jpg",
+  "/apartments/ngor/1-salon.jpg",
+  "/apartments/mamelles/8-piscine.jpg",
+  "/apartments/ngor/9-terrasse.jpg",
 ];
 
 export default function HeroSlider() {

@@ -1,17 +1,17 @@
 export const site = {
   name: "FABI Conciergerie",
   brand: "FABI",
-  tagline: "Séjours d'exception au Sénégal",
-  phone: "+221 77 000 00 00",
-  phoneHref: "tel:+221770000000",
-  whatsapp: "+221770000000",
+  tagline: "L'art de vous accompagner",
+  phone: "+221 71 186 76 76",
+  phoneHref: "tel:+221711867676",
+  whatsapp: "+221711867676",
   whatsappHref:
-    "https://wa.me/221770000000?text=Bonjour%20FABI%20Conciergerie%2C%20je%20souhaite%20des%20informations.",
-  email: "contact@fabi-conciergerie.com",
-  emailHref: "mailto:contact@fabi-conciergerie.com",
-  address: "Almadies, Dakar — Sénégal",
+    "https://wa.me/221711867676?text=Bonjour%20FABI%20Conciergerie%2C%20je%20souhaite%20des%20informations.",
+  email: "fabiconciergerie@gmail.com",
+  emailHref: "mailto:fabiconciergerie@gmail.com",
+  address: "Dakar — Sénégal",
   bookACallHref:
-    "https://wa.me/221770000000?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20un%20appel%20avec%20FABI%20Conciergerie.",
+    "https://wa.me/221711867676?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20un%20appel%20avec%20FABI%20Conciergerie.",
   socials: {
     instagram: "https://instagram.com/",
     facebook: "https://facebook.com/",

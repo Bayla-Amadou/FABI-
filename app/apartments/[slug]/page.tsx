@@ -133,6 +133,25 @@ export default function ApartmentDetail({
               </div>
             </Reveal>
 
+            {apt.residenceAmenities && apt.residenceAmenities.length > 0 && (
+              <Reveal>
+                <div>
+                  <h2 className="heading-md">La résidence</h2>
+                  <ul className="mt-6 grid gap-3 sm:grid-cols-2">
+                    {apt.residenceAmenities.map((a) => (
+                      <li
+                        key={a}
+                        className="flex items-center gap-3 rounded-xl border border-bronze/20 bg-paper-100 px-4 py-3 text-sm text-ink-700"
+                      >
+                        <Check className="h-4 w-4 text-bronze" />
+                        {a}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </Reveal>
+            )}
+
             <Reveal>
               <div>
                 <h2 className="heading-md">Localisation</h2>
