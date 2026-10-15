@@ -63,7 +63,6 @@ export default function HomePage() {
                 et les propriétaires dans la gestion et la valorisation de leurs biens.
               </p>
               <div className="mt-8 flex items-center justify-center gap-2">
-                <span className="h-px w-8 bg-bronze" />
                 <div className="bullet-row">
                   {values.map((v, i) => (
                     <span key={v} className="inline-flex items-center">
@@ -72,7 +71,6 @@ export default function HomePage() {
                     </span>
                   ))}
                 </div>
-                <span className="h-px w-8 bg-bronze" />
               </div>
             </div>
           </Reveal>
@@ -134,11 +132,9 @@ export default function HomePage() {
             </div>
           </div>
           <div className="mt-8 flex items-center justify-center gap-2 text-bronze">
-            <span className="h-px w-8 bg-bronze" />
             <span className="bullet-row">
               <span>LOCATIONS</span><span className="dot" /><span>TRANSFERTS</span><span className="dot" /><span>CHAUFFEUR</span>
             </span>
-            <span className="h-px w-8 bg-bronze" />
           </div>
           <div className="mt-10 text-center">
             <Link href="/services" className="btn-bronze">
@@ -177,11 +173,9 @@ export default function HomePage() {
             </div>
           </div>
           <div className="mt-8 flex items-center justify-center gap-2 text-bronze">
-            <span className="h-px w-8 bg-bronze" />
             <span className="bullet-row">
               <span>GESTION</span><span className="dot" /><span>VALORISATION</span><span className="dot" /><span>SUIVI</span>
             </span>
-            <span className="h-px w-8 bg-bronze" />
           </div>
           <div className="mt-10 flex flex-wrap justify-center gap-4">
             <Link href="/proprietaires" className="btn-bronze">
@@ -215,9 +209,7 @@ export default function HomePage() {
                 </Link>
               </div>
               <div className="mt-10 flex items-center justify-center gap-2 text-bronze">
-                <span className="h-px w-8 bg-bronze" />
                 <span className="text-[11px] font-medium uppercase tracking-[0.35em]">FABI Conciergerie <span className="dot" /> Dakar</span>
-                <span className="h-px w-8 bg-bronze" />
               </div>
             </div>
           </Reveal>

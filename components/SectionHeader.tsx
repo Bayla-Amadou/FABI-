@@ -19,11 +19,9 @@ export default function SectionHeader({
       {eyebrow && (
         <Reveal>
           <div className={`flex items-center gap-3 ${align === "center" ? "justify-center" : ""}`}>
-            <span className="h-px w-8 bg-bronze" />
             <span className={`text-[11px] font-medium uppercase tracking-[0.35em] ${isLight ? "text-bronze-light" : "text-bronze"}`}>
               {eyebrow}
             </span>
-            <span className="h-px w-8 bg-bronze" />
           </div>
         </Reveal>
       )}

@@ -1,50 +1,40 @@
 export function WaveLogo({ className = "" }: { className?: string }) {
+  // Wave Senegal: carré arrondi bleu turquoise, "W" blanc en forme de vague
   return (
-    <svg viewBox="0 0 40 40" className={className} aria-hidden>
-      <rect width="40" height="40" rx="10" fill="#1DC8F2" />
+    <svg viewBox="0 0 48 48" className={className} aria-hidden>
+      <rect width="48" height="48" rx="12" fill="#1DC8F2" />
+      {/* W stylisé — formé de deux vagues */}
       <path
-        d="M8 23 C 12 15, 16 31, 20 23 C 24 15, 28 31, 32 23"
+        d="M9 18 C 11 18, 12 20, 14 24 C 16 28, 17 32, 19 32 C 21 32, 22 28, 24 24 C 26 20, 27 18, 29 24 C 31 30, 32 32, 34 32 C 36 32, 37 28, 39 20"
         stroke="white"
-        strokeWidth="3"
+        strokeWidth="3.4"
         strokeLinecap="round"
+        strokeLinejoin="round"
         fill="none"
-      />
-      <path
-        d="M8 15 C 12 11, 16 19, 20 15"
-        stroke="white"
-        strokeWidth="2"
-        strokeLinecap="round"
-        fill="none"
-        opacity="0.7"
       />
     </svg>
   );
 }
 
 export function OrangeMoneyLogo({ className = "" }: { className?: string }) {
+  // Orange Money: carré orange avec "orange" blanc puis "money" gris en dessous
   return (
-    <svg viewBox="0 0 40 40" className={className} aria-hidden>
-      <rect width="40" height="40" rx="4" fill="#FF7900" />
+    <svg viewBox="0 0 48 48" className={className} aria-hidden>
+      <rect width="48" height="48" fill="#FF7900" />
       <text
-        x="20"
-        y="18"
+        x="24" y="22"
         textAnchor="middle"
-        fontFamily="Helvetica, Arial, sans-serif"
-        fontWeight="900"
-        fontSize="9"
-        fill="white"
+        fontFamily="Helvetica Neue, Helvetica, Arial, sans-serif"
+        fontWeight="900" fontSize="10.5" fill="white"
       >
         orange
       </text>
       <text
-        x="20"
-        y="30"
+        x="24" y="35"
         textAnchor="middle"
-        fontFamily="Helvetica, Arial, sans-serif"
-        fontWeight="700"
-        fontSize="7"
-        fill="white"
-        opacity="0.95"
+        fontFamily="Helvetica Neue, Helvetica, Arial, sans-serif"
+        fontWeight="400" fontSize="8.5" fill="white"
+        letterSpacing="0.3"
       >
         money
       </text>
@@ -53,29 +43,23 @@ export function OrangeMoneyLogo({ className = "" }: { className?: string }) {
 }
 
 export function FreeMoneyLogo({ className = "" }: { className?: string }) {
+  // Free: fond blanc avec carré rouge Free + "money" en-dessous
   return (
-    <svg viewBox="0 0 40 40" className={className} aria-hidden>
-      <rect width="40" height="40" rx="8" fill="#CC0033" />
+    <svg viewBox="0 0 48 48" className={className} aria-hidden>
+      <rect width="48" height="48" rx="6" fill="#CC0033" />
       <text
-        x="20"
-        y="18"
+        x="24" y="22"
         textAnchor="middle"
-        fontFamily="Helvetica, Arial, sans-serif"
-        fontWeight="900"
-        fontSize="10"
-        fill="white"
+        fontFamily="Helvetica Neue, Helvetica, Arial, sans-serif"
+        fontWeight="900" fontSize="11" fill="white"
       >
         free
       </text>
       <text
-        x="20"
-        y="30"
+        x="24" y="35"
         textAnchor="middle"
-        fontFamily="Helvetica, Arial, sans-serif"
-        fontWeight="500"
-        fontSize="7"
-        fill="white"
-        opacity="0.9"
+        fontFamily="Helvetica Neue, Helvetica, Arial, sans-serif"
+        fontWeight="400" fontSize="7.5" fill="white"
       >
         money
       </text>
@@ -84,17 +68,16 @@ export function FreeMoneyLogo({ className = "" }: { className?: string }) {
 }
 
 export function WizallLogo({ className = "" }: { className?: string }) {
+  // Wizall: jaune/orange avec texte "wizall" noir
   return (
-    <svg viewBox="0 0 40 40" className={className} aria-hidden>
-      <rect width="40" height="40" rx="8" fill="#FFC72C" />
+    <svg viewBox="0 0 48 48" className={className} aria-hidden>
+      <rect width="48" height="48" rx="8" fill="#FFC72C" />
       <text
-        x="20"
-        y="24"
+        x="24" y="29"
         textAnchor="middle"
-        fontFamily="Helvetica, Arial, sans-serif"
-        fontWeight="900"
-        fontSize="11"
-        fill="#141112"
+        fontFamily="Helvetica Neue, Helvetica, Arial, sans-serif"
+        fontWeight="900" fontSize="11.5" fill="#141112"
+        letterSpacing="-0.3"
       >
         wizall
       </text>
@@ -103,29 +86,24 @@ export function WizallLogo({ className = "" }: { className?: string }) {
 }
 
 export function KpayLogo({ className = "" }: { className?: string }) {
+  // Kpay: violet avec "K" large blanc + "pay" en dessous
   return (
-    <svg viewBox="0 0 40 40" className={className} aria-hidden>
-      <rect width="40" height="40" rx="8" fill="#6A1B9A" />
+    <svg viewBox="0 0 48 48" className={className} aria-hidden>
+      <rect width="48" height="48" rx="8" fill="#6A1B9A" />
       <text
-        x="20"
-        y="25"
+        x="24" y="25"
         textAnchor="middle"
-        fontFamily="Helvetica, Arial, sans-serif"
-        fontWeight="900"
-        fontSize="14"
-        fill="white"
+        fontFamily="Helvetica Neue, Helvetica, Arial, sans-serif"
+        fontWeight="900" fontSize="16" fill="white"
       >
         K
       </text>
       <text
-        x="20"
-        y="33"
+        x="24" y="37"
         textAnchor="middle"
-        fontFamily="Helvetica, Arial, sans-serif"
-        fontWeight="700"
-        fontSize="5"
-        fill="white"
-        letterSpacing="1"
+        fontFamily="Helvetica Neue, Helvetica, Arial, sans-serif"
+        fontWeight="700" fontSize="7" fill="white"
+        letterSpacing="1.5"
       >
         PAY
       </text>
@@ -134,42 +112,32 @@ export function KpayLogo({ className = "" }: { className?: string }) {
 }
 
 export function CardLogo({ className = "" }: { className?: string }) {
+  // Carte bancaire : fond foncé + Visa doré + anneaux Mastercard
   return (
-    <svg viewBox="0 0 60 40" className={className} aria-hidden>
-      <rect width="60" height="40" rx="8" fill="#1B1512" />
-      {/* Visa */}
+    <svg viewBox="0 0 72 48" className={className} aria-hidden>
+      <rect width="72" height="48" rx="8" fill="#1B1512" />
       <text
-        x="18"
-        y="19"
+        x="21" y="22"
         textAnchor="middle"
-        fontFamily="Helvetica, Arial, sans-serif"
-        fontWeight="900"
-        fontSize="9"
-        fill="#F7B600"
+        fontFamily="Helvetica Neue, Helvetica, Arial, sans-serif"
+        fontWeight="900" fontSize="10" fill="#F7B600"
+        letterSpacing="0.5"
       >
         VISA
       </text>
-      {/* Mastercard circles */}
-      <g transform="translate(32, 22)">
-        <circle cx="7" cy="7" r="7" fill="#EB001B" opacity="0.9" />
-        <circle cx="14" cy="7" r="7" fill="#F79E1B" opacity="0.9" />
-        <path
-          d="M 10.5 2 A 7 7 0 0 1 10.5 12 A 7 7 0 0 1 10.5 2 Z"
-          fill="#FF5F00"
-        />
+      <g transform="translate(38, 25)">
+        <circle cx="8" cy="8" r="8" fill="#EB001B" opacity="0.92" />
+        <circle cx="18" cy="8" r="8" fill="#F79E1B" opacity="0.92" />
+        <path d="M 13 2 A 8 8 0 0 1 13 14 A 8 8 0 0 1 13 2 Z" fill="#FF5F00" />
       </g>
       <text
-        x="30"
-        y="12"
+        x="36" y="12"
         textAnchor="middle"
-        fontFamily="Helvetica, Arial, sans-serif"
-        fontWeight="500"
-        fontSize="5"
-        fill="white"
-        opacity="0.6"
-        letterSpacing="1.5"
+        fontFamily="Helvetica Neue, Helvetica, Arial, sans-serif"
+        fontWeight="500" fontSize="5" fill="white"
+        opacity="0.65" letterSpacing="1.5"
       >
-        BANK CARD
+        CARTE BANCAIRE
       </text>
     </svg>
   );

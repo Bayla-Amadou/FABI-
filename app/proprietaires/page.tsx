@@ -47,11 +47,9 @@ export default function OwnersPage() {
 
       <section className="py-8 md:py-12">
         <div className="container-x flex items-center justify-center gap-2 text-bronze">
-          <span className="h-px w-8 bg-bronze" />
           <span className="bullet-row">
             <span>GESTION</span><span className="dot" /><span>VALORISATION</span><span className="dot" /><span>SUIVI</span>
           </span>
-          <span className="h-px w-8 bg-bronze" />
         </div>
       </section>
 
@@ -107,7 +105,6 @@ export default function OwnersPage() {
         <div className="container-x grid gap-14 lg:grid-cols-2 items-start">
           <div>
             <div className="flex items-center gap-3">
-              <span className="h-px w-8 bg-bronze" />
               <span className="text-[11px] font-medium uppercase tracking-[0.35em] text-bronze">Passons à l'action</span>
             </div>
             <h2 className="heading-lg mt-6">Confiez-nous votre appartement</h2>

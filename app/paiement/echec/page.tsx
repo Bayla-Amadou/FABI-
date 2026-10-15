@@ -15,9 +15,7 @@ export default function PaymentErrorPage({
       <div className="container-x max-w-xl mx-auto text-center">
         <XCircle className="mx-auto h-16 w-16 text-red-500" strokeWidth={1.5} />
         <div className="mt-8 flex items-center gap-3 justify-center">
-          <span className="h-px w-8 bg-bronze" />
           <span className="text-[11px] font-medium uppercase tracking-[0.35em] text-bronze">Paiement non abouti</span>
-          <span className="h-px w-8 bg-bronze" />
         </div>
         <h1 className="heading-xl mt-6">Une erreur est survenue</h1>
         <p className="subtitle mt-6">

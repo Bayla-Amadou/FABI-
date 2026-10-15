@@ -56,7 +56,6 @@ export default function ApartmentDetail({
           <div className="mt-6 flex flex-col md:flex-row md:items-end md:justify-between gap-6">
             <div>
               <div className="flex items-center gap-3">
-                <span className="h-px w-8 bg-bronze" />
                 <span className="text-[11px] font-medium uppercase tracking-[0.35em] text-bronze">
                   {apt.neighborhood} <span className="dot" /> {apt.city}
                 </span>

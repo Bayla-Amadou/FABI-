@@ -15,9 +15,7 @@ export default function PageHero({
       <div className="container-x relative text-center max-w-4xl mx-auto">
         <Reveal>
           <div className="flex items-center gap-3 justify-center">
-            <span className="h-px w-8 bg-bronze" />
             <span className="text-[11px] font-medium uppercase tracking-[0.35em] text-bronze">{eyebrow}</span>
-            <span className="h-px w-8 bg-bronze" />
           </div>
         </Reveal>
         <Reveal delay={0.1}>

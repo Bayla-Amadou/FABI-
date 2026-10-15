@@ -28,8 +28,7 @@ export default function HeroSlider() {
       <div className="container-x relative grid gap-14 lg:grid-cols-12 items-center pb-16">
         <div className="lg:col-span-6 relative z-10 text-center lg:text-left">
           <div className="flex items-center gap-3 justify-center lg:justify-start">
-            <span className="eyebrow-line" />
-            <span className="eyebrow">Dakar <span className="dot" /> Sénégal</span>
+            <span className="eyebrow">Sénégal</span>
           </div>
           <h1 className="heading-hero mt-8">
             L'art de vous accompagner
@@ -47,8 +46,7 @@ export default function HeroSlider() {
               Confier mon bien
             </Link>
           </div>
-          <div className="mt-14 flex items-center gap-3 justify-center lg:justify-start">
-            <span className="h-px w-8 bg-bronze" />
+          <div className="mt-14 flex items-center justify-center lg:justify-start">
             <span className="bullet-row">
               <span>PROXIMITÉ</span><span className="dot" /><span>FIABILITÉ</span><span className="dot" /><span>EXCELLENCE</span>
             </span>

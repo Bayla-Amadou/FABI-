@@ -61,11 +61,9 @@ export default function ServicesPage() {
                 ))}
               </div>
               <div className="mt-10 flex items-center justify-center gap-2 text-bronze">
-                <span className="h-px w-8 bg-bronze" />
                 <span className="bullet-row">
                   <span>LOCATIONS</span><span className="dot" /><span>TRANSFERTS</span><span className="dot" /><span>CHAUFFEUR</span>
                 </span>
-                <span className="h-px w-8 bg-bronze" />
               </div>
             </div>
           </Reveal>
