@@ -4,12 +4,12 @@ import { useMemo, useState } from "react";
 import { Users, Clock, Minus, Plus } from "lucide-react";
 import { Apartment, formatXOF } from "@/lib/apartments";
 import DateRangeCalendar, { DateRange } from "./DateRangeCalendar";
-import PaymentModal from "./PaymentModal";
+import RequestModal from "./RequestModal";
 
 export default function BookingSidebar({ apartment }: { apartment: Apartment }) {
   const [range, setRange] = useState<DateRange>({ checkIn: null, checkOut: null });
   const [guests, setGuests] = useState(2);
-  const [paymentOpen, setPaymentOpen] = useState(false);
+  const [requestOpen, setRequestOpen] = useState(false);
 
   const minNights = apartment.minNights ?? 1;
   const checkInTime = apartment.checkInTime ?? "15:00";
@@ -156,7 +156,7 @@ export default function BookingSidebar({ apartment }: { apartment: Apartment }) 
         {/* CTA */}
         <button
           type="button"
-          onClick={() => setPaymentOpen(true)}
+          onClick={() => setRequestOpen(true)}
           disabled={!canReserve}
           className="btn-bronze mt-6 w-full disabled:opacity-40 disabled:cursor-not-allowed"
         >
@@ -164,22 +164,22 @@ export default function BookingSidebar({ apartment }: { apartment: Apartment }) 
             ? "Choisissez vos dates"
             : nights < minNights
             ? `${minNights} nuits minimum`
-            : "Réserver"}
+            : "Envoyer une demande"}
         </button>
         <p className="mt-3 text-center text-[10px] uppercase tracking-[0.25em] text-ink-500">
-          Paiement 100% sécurisé · Vous ne serez pas débité tout de suite
+          Demande sans engagement · Réponse sous 24h
         </p>
       </div>
 
-      {paymentOpen && range.checkIn && range.checkOut && (
-        <PaymentModal
+      {requestOpen && range.checkIn && range.checkOut && (
+        <RequestModal
           apartment={apartment}
           checkIn={range.checkIn}
           checkOut={range.checkOut}
           guests={guests}
           nights={nights}
           grandTotal={grandTotal}
-          onClose={() => setPaymentOpen(false)}
+          onClose={() => setRequestOpen(false)}
         />
       )}
     </aside>
