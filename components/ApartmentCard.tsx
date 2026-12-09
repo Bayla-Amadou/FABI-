@@ -34,7 +34,7 @@ export default function ApartmentCard({
           <p className="text-[10px] uppercase tracking-[0.3em] text-white/85">
             {apartment.city}, Sénégal
           </p>
-          <h3 className="mt-1 font-display font-black text-2xl uppercase">{apartment.name}</h3>
+          <h3 className="mt-1 font-display font-black text-xl uppercase">{apartment.name}</h3>
         </div>
       </div>
       <div className="flex flex-1 flex-col justify-between p-7 md:p-8">
@@ -60,7 +60,7 @@ export default function ApartmentCard({
             <p className="text-[10px] uppercase tracking-[0.28em] text-ink-500">
               À partir de
             </p>
-            <p className="font-display font-black text-2xl text-ink-900 mt-1">
+            <p className="font-display font-black text-xl text-ink-900 mt-1">
               {formatXOF(apartment.price)}
               <span className="ml-1 text-xs font-sans uppercase tracking-widest text-ink-500">/ nuit</span>
             </p>

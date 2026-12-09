@@ -36,7 +36,7 @@ export default function BookingSidebar({ apartment }: { apartment: Apartment }) 
         {/* Price header */}
         <div className="flex items-baseline justify-between gap-3">
           <div>
-            <p className="font-display font-black text-3xl text-ink-900">
+            <p className="font-display font-black text-2xl text-ink-900">
               {formatXOF(apartment.price)}
             </p>
             <p className="text-xs uppercase tracking-[0.25em] text-ink-500 mt-1">
